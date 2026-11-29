@@ -4,7 +4,7 @@
 **Name:** Yash Sharma  
 **Course:** B.Tech Computer Science and Engineering  
 **University:** K.R. Mangalam University, Gurugram  
-**Duration:** 2024–2028
+**Duration:** 2026–2030
 
 ---
 
