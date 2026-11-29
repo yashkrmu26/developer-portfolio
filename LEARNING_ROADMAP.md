@@ -1,5 +1,5 @@
 # K.R. MANGALAM UNIVERSITY
-## B.Tech CSE | SIX-SEMESTER LEARNING ROADMAP
+## B.TECH CSE — SIX-SEMESTER LEARNING ROADMAP
 
 **Name:** Yash Sharma  
 **Course:** B.Tech Computer Science and Engineering  
@@ -10,119 +10,115 @@
 
 ## 1. STARTING POINT ASSESSMENT
 
-**Current Skill Proficiency (Scale: 1–4)**
-
-| Technical Skill | Level |
-|---              |   ---:|
-| Python          | 2 – Beginner |
-| Linux / Bash    | 2 – Beginner |
-| Git / GitHub    | 3 – Intermediate |
-| DSA             | 1 – No knowledge |
-| Databases       | 2 – Beginner |
+| Skill | Current Level |
+|---|---|
+| Python | 2 – Beginner |
+| Linux / Bash | 2 – Beginner |
+| Git / GitHub | 3 – Intermediate |
+| DSA | 1 – No Knowledge |
+| Databases | 2 – Beginner |
 | Web Development | 3 – Intermediate |
-**Chosen Specialisation:**
 
-**Track A — Software / Full-Stack Development**
+**Chosen Specialisation: Track A — Software / Full-Stack Development**
 
-My primary career interest is software development, particularly building web applications and backend systems.
+My goal is to develop strong programming skills and become a software developer.
 
 ---
 
 ## 2. SIX-SEMESTER LEARNING ROADMAP
 
-### SEMESTER 1 — FOUNDATIONS
+### SEMESTER 1 — FOUNDATIONS (CURRENT)
 
-**Core Skills:**
-- Python programming fundamentals
-- Linux terminal and basic commands
-- Git and GitHub fundamentals
-- Binary number systems
+**University Subjects:**
+- Python Programming
+- Web Development
+- Digital Electronics
+- Mathematics
+- Makers Lab
+
+**Technical Skills:**
+- Python fundamentals
+- HTML and CSS basics
+- Linux terminal
+- Git and GitHub
 
 **Projects:**
 - CSE103 Lab Portfolio
 - GitHub Profile README
+- AI-Enabled IoT Smart Study System (Group Project)
+
+**Personal Project Idea:**
+- Python Study Planner — a program to organise study subjects, tasks and deadlines.
 
 **Certifications:**
 - HackerRank Python (Basic)
 
-**Learning Platforms:**
-- HackerRank
-- freeCodeCamp
-
-**Weekly Habit:** 2–3 hours of additional technical learning.
+**Monthly Targets:**
+1. Month 1: Complete Python fundamentals and solve 15 practice problems.
+2. Month 2: Build a basic website using HTML and CSS.
+3. Month 3: Develop a basic Python Study Planner and upload it to GitHub.
 
 ### SEMESTER 2 — CORE COMPUTER SCIENCE
 
-**Core Skills:**
+**Expected Academic Focus:** Programming, Mathematics and foundational computer science subjects (to be updated according to the university curriculum).
+
+**Technical Skills:**
+- Python OOP
 - Data Structures: Arrays, Linked Lists, Stacks and Queues
-- Python OOP, inheritance and file handling
-- C++ programming fundamentals
+- C++ fundamentals
+- File handling
 
 **Projects:**
 - DSA Implementation Repository
-- Implement at least 5 data structures from scratch.
+- Implement at least five data structures.
 
 **Certifications:**
-- NPTEL Introduction to Programming in Python (if available)
+- NPTEL Programming course (if available).
 
-**Learning Platforms:**
-- LeetCode
-- GeeksforGeeks
-- HackerRank
-
-**Target:** Solve 50 beginner-level DSA problems.
+**Target:** Solve 50 beginner-level coding problems.
 
 ### SEMESTER 3 — INTERMEDIATE DEVELOPMENT
 
-**Core Skills:**
-- MySQL and SQL queries
+**Expected Academic Focus:** Database Management Systems, Operating Systems and Computer Networks (subject allocation to be confirmed).
+
+**Technical Skills:**
+- MySQL and SQL
 - HTML, CSS and JavaScript
-- Database Management Systems
-- Operating Systems and Computer Networks
+- Database fundamentals
 
 **Projects:**
 - Student Record Management System using Python and MySQL.
 
 **Certifications:**
-- freeCodeCamp Responsive Web Design
-
-**Learning Platforms:**
-- freeCodeCamp
-- HackerRank SQL
-- W3Schools
+- freeCodeCamp Responsive Web Design.
 
 **Target:** Develop a working database-based application.
 
 ### SEMESTER 4 — ADVANCED DEVELOPMENT
 
-**Core Skills:**
-- Flask or Django framework
+**Technical Skills:**
+- Flask or Django
 - REST API development
 - Advanced SQL
-- Software Engineering fundamentals
+- Software Engineering
 
 **Projects:**
-- Task Manager Web Application using Flask, SQLite, HTML and CSS.
+- Task Manager Web Application using Flask and SQLite.
 
 **Certifications:**
-- AWS Cloud Practitioner Essentials (free learning course)
+- AWS Cloud Practitioner Essentials learning course.
 
-**Learning Platforms:**
-- LeetCode
-- AWS Skill Builder
-- freeCodeCamp
-
-**Target:** Build and deploy my first complete web application and start applying for internships.
+**Target:** Complete and deploy a full-stack mini-project and begin internship applications.
 
 ### SEMESTER 5 — SPECIALISATION
 
 **Chosen Track: Track A — Software / Full-Stack Development**
 
-**Core Skills:**
+**Technical Skills:**
 - React.js
 - Node.js and Express.js
 - MongoDB
-- REST APIs and GraphQL basics
+- REST APIs
 - Docker fundamentals
 
 **Projects:**
@@ -130,67 +126,71 @@ My primary career interest is software development, particularly building web ap
 - Personal Developer Portfolio Website
 
 **Certifications:**
-- Meta Front-End Developer Certificate (Coursera)
+- Meta Front-End Developer Certificate (Coursera).
 
-**Internship Target:**
+**Career Target:**
 - Apply for software development internships.
-- Gain practical experience through real-world projects.
+- Gain practical experience through projects.
 
-**Target:** Complete two specialisation projects with proper GitHub documentation and live demonstrations.
+**Target:** Complete two specialisation projects with proper documentation.
 
 ### SEMESTER 6 — INDUSTRY READINESS
 
-**Core Skills:**
-- Advanced DSA and problem-solving
+**Technical Skills:**
+- Advanced DSA
 - System Design fundamentals
-- Software testing and debugging
-- Deployment and application maintenance
+- Software Testing
+- Application Deployment
 
-**Capstone Project:**
-- Develop a major full-stack application in a team of 3–4 members.
+**Projects:**
+- Major team-based capstone project.
 
-**Resume and Portfolio:**
-- Maintain at least 3–5 completed GitHub projects.
-- Update LinkedIn and technical resume.
-- Showcase projects, internship experience and certifications.
-
-**Placement Preparation:**
+**Career Preparation:**
+- Maintain 3–5 completed GitHub projects.
+- Update technical resume and LinkedIn.
+- Practise technical and HR interviews.
 - Solve 100+ LeetCode problems.
-- Participate in mock interviews.
-- Prepare for technical and HR interviews.
 
-**Final Career Goal:** Secure a software development job or internship opportunity before graduation.
+**Final Goal:** Become industry-ready and secure a software development opportunity before graduation.
 
 ---
 
-## 3. KEY MILESTONES TIMELINE
+## 3. KEY MILESTONES
 
 | Semester | Expected Achievement |
 |---|---|
-| Semester 1 | Python basics, GitHub profile and lab repository |
-| Semester 2 | Python OOP, DSA fundamentals and 50 coding problems |
-| Semester 3 | SQL knowledge and first database project |
-| Semester 4 | First full-stack project and internship applications |
+| Semester 1 | Python basics, GitHub portfolio and first mini-project |
+| Semester 2 | OOP, DSA fundamentals and 50 coding problems |
+| Semester 3 | SQL knowledge and database project |
+| Semester 4 | Full-stack project and internship applications |
 | Semester 5 | Two specialisation projects and internship experience |
-| Semester 6 | Capstone project, placement preparation and job opportunity |
+| Semester 6 | Capstone project and placement preparation |
 
 ---
 
-## 4. WEEKLY LEARNING COMMITMENT
+## 4. MENTORSHIP PLAN
 
-- **3 hours:** Programming and DSA practice.
-- **2 hours:** Learning web development.
-- **1 hour:** GitHub updates and project documentation.
-- **1 hour:** Revision and technical learning.
+**Current Mentor:** None identified.
+
+**Future Plan:** Approach a CSE faculty member or senior student for guidance regarding programming, projects and internship preparation.
+
+---
+
+## 5. WEEKLY LEARNING COMMITMENT
+
+- 3 hours: Programming and DSA practice.
+- 2 hours: Web development.
+- 1 hour: GitHub and project documentation.
+- 1 hour: Revision and technical learning.
 
 **Total: 7 hours per week outside university classes.**
 
 ---
 
-## 5. CONCLUSION
+## 6. CONCLUSION
 
-This six-semester roadmap provides a structured approach to developing my technical knowledge and professional skills. I aim to strengthen my programming fundamentals, improve problem-solving abilities, and gain practical experience through projects and internships.
+This roadmap will help me develop my technical knowledge semester by semester. My primary focus is to strengthen programming fundamentals, improve problem-solving abilities and gain practical experience through individual and group projects.
 
-By following this roadmap, I intend to become an industry-ready software developer with a strong technical portfolio and the ability to build real-world applications.
+I aim to build a strong GitHub portfolio, complete relevant certifications and prepare for future internship and placement opportunities.
 
-**GitHub Portfolio:** https://github.com/yashkrmu26
+**GitHub:** https://github.com/yashkrmu26
